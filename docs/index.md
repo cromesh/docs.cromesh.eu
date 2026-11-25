@@ -26,7 +26,7 @@ Sve što trebate za izgradnju, korištenje i razumijevanje CroMesh mreže — na
 </div>
 
 <figure class="cromesh-doc-photo">
-  <img src="assets/images/home-meetup-plakat.jpg" alt="Plakat: CroMesh meetup, 12.12.2026. u 11h, Nova cesta 186, Zagreb" style="opacity:.75" loading="lazy">
+  <img src="assets/images/home-meetup-plakat-3.jpg" alt="Plakat: CroMesh meetup, 12.12.2026. u 11h, Nova cesta 186, Zagreb" style="opacity:.65" loading="lazy">
 </figure>
 
 <div class="cromesh-feature-grid" markdown>
