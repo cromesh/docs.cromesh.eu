@@ -52,13 +52,17 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 │  ├─ v3.9.1  Riješeni TODO-i, ikona MeshCore taba, ispravljene tvrdnje
 │  ├─ v3.9.2  Fotografije, provjera prema službenoj dokumentaciji i preuređenje MeshCore taba
 │  └─ v3.9.3  Svaka stranica u vlastitoj mapi, lektura i čišćenje MeshCore taba
-└─ v4.0.0  MeshCore tab dovršen, lektura i ispravci
-   ├─ v4.0.1  Stranice obogaćene slikama sa meetupa
-   ├─ v4.0.2  Nove fotografije
-   └─ v4.0.3  Trenutna verzija — prelazak na GitHub Pages
+├─ v4.0.0  MeshCore tab dovršen, lektura i ispravci
+│  ├─ v4.0.1  Stranice obogaćene slikama sa meetupa
+│  ├─ v4.0.2  Nove fotografije
+│  └─ v4.0.3  Prelazak na GitHub Pages
+└─ v4.1.0  Trenutna verzija — plakat meetupa na naslovnici
 ```
 
 ## Changelog
+
+### v4.1.0 — Plakat meetupa na naslovnici
+- **Naslovnica:** plakat „CroMesh meetup” (12.12.2026., Zagreb) zamijenio je prethodnu fotografiju ispod odjeljka „Naše poveznice”; prikazan s 75 % neprozirnosti, bez opisa.
 
 ### v4.0.3 — Prelazak na GitHub Pages
 - **Objava:** stranica se objavljuje putem GitHub Pages (`pages.yml`); uklonjen stari `deploy.yml` koji je objavljivao u granu `build`.

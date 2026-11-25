@@ -71,8 +71,7 @@ Privatnost, sigurnost i sloboda komunikacije.
 </div>
 
 <figure class="cromesh-doc-photo">
-  <img src="assets/images/home-susreti.jpg" alt="Pridruži nam se na mreži i uživo, na jednom od susreta koji uskoro stižu!" loading="lazy">
-  <figcaption>Slike s prvog meetupa, kolaž by Gemini AI</figcaption>
+  <img src="assets/images/home-meetup-plakat.jpg" alt="Plakat: CroMesh meetup, 12.12.2026. u 11h, Nova cesta 186, Zagreb" style="opacity:.75" loading="lazy">
 </figure>
 
 ## Brzi pristup
