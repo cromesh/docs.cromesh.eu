@@ -62,7 +62,7 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 ## Changelog
 
 ### v4.1.0 — Plakat meetupa na naslovnici
-- **Naslovnica:** plakat „CroMesh meetup” (12.12.2026., Zagreb) zamijenio je prethodnu fotografiju ispod odjeljka „Naše poveznice”; prikazan s 75 % neprozirnosti, bez opisa.
+- **Naslovnica:** plakat „CroMesh meetup” (12.12.2026., Zagreb) zamijenio je prethodnu fotografiju i prebačen je ispod gumba „Pregledaj vodiče”, iznad odjeljka „Mesh mreža”; prikazan s 75 % neprozirnosti, bez opisa.
 
 ### v4.0.3 — Prelazak na GitHub Pages
 - **Objava:** stranica se objavljuje putem GitHub Pages (`pages.yml`); uklonjen stari `deploy.yml` koji je objavljivao u granu `build`.
