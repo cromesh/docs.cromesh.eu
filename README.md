@@ -69,6 +69,7 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
   čula”, „frekvencijski pojas” (umjesto „slot”) i „popunjavanje praznina” (umjesto „rupa”) u
   objavama Novosti, Čestim pitanjima i Ulogama i imenovanju.
 - **Novosti:** objava o III. meetupu ima datum 2. 12. 2026. i najnovija je među novim objavama.
+- **Novosti:** iz objave o prvom meetupu uklonjena fotografija s opisom „Damjan analizira kutiju za sapun, kućište RPi; by Amir”.
 
 ### v4.1.2 — Ikona Novosti i objava o III. meetupu
 - **Novosti:** nova ikona taba (tri uskličnika, srednji najveći).
