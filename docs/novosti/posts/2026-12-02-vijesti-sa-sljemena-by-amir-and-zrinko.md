@@ -18,8 +18,8 @@ Na prvoj fotografiji je **MT router**, postavljen na stupu. Na drugoj je **MC re
 Solarni sustav temelji se na sljedećim komponentama:
 
 - **Platforma:** Seeed Studio XIAO nRF52840 kit
-- **Baterija:** dvije Li-Ion ćelije 18650, ukupnog kapaciteta približno 4400 mAh
-- **Solarni panel:** kineski panel deklariran do 10 W, izmjerene snage oko 2,5 W
+- **Baterija:** dvije Li-Ion ćelije 18650, ukupna kapaciteta približno 4400 mAh
+- **Solarni panel:** kineski panel deklariran do 10 W, izmjereno snage oko 2,5 W
 - **Punjenje:** mali solarni regulator
 - **Zaštita baterije:** BMS modul
 - **Antena:** sleeve dipol, deklariranog pojačanja 2 dBi
@@ -34,7 +34,7 @@ Snijeg, led i niske temperature predstavljaju izazov za svaku vanjsku instalacij
 
 ---
 
-**Zrinko, CroMesh.eu**
+*Zrinko, CroMesh.eu*
 
 <figure class="cromesh-doc-photo">
   <img src="../../assets/images/MT_router.jpg" alt="MT router na stupu, prekriven snijegom" loading="lazy">
