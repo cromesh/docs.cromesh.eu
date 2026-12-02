@@ -71,6 +71,32 @@ postavkama sustava i ponovno ga upariti.
 [izvorni kod (GitHub)](https://github.com/meshtastic/Meshtastic-Apple) ·
 [službena dokumentacija](https://meshtastic.org/docs/software/apple/)
 
+## Zasloni na uređaju (BaseUI, MUI, InkHUD) { #zasloni }
+
+Uz aplikacije, sam uređaj može imati sučelje. Postoje tri službene varijante
+([dokumentacija](https://meshtastic.org/docs/configuration/device-uis/)):
+
+- **BaseUI** je zadano sučelje za OLED i jednostavne TFT zaslone. U verziji 2.7 je
+  preimenovano i iznova dizajnirano: regija i vremenska zona postavljaju se izravno na
+  uređaju, digitalni sat (12 ili 24 h), ikona za favorite i izbornik koji se sam skriva. Na
+  podržanim TFT uređajima moguće je **prebacivanje između BaseUI i MUI bez flashanja
+  zasebnog firmwarea**. Firmware 2.8 donosi obojeni BaseUI za TFT zaslone.
+- **Meshtastic UI (MUI)** je zasebno sučelje prilagođeno dodiru: poruke, karta, navigacija
+  i osnovne postavke bez mobilne aplikacije.
+- **InkHUD** je sučelje za **e-ink** zaslone, zamišljeno kao brz pogled "na prvu".
+  Upravlja se jednom tipkom: kratki pritisak mijenja aplet, a dugi otvara izbornik. Apleti
+  prikazuju različite informacije i mogu se uključiti ili isključiti, a "tiling" prikazuje
+  više apleta odjednom (Options → Layout).
+
+**InkHUD instalacija:** u web flasheru odaberi firmware 2.6+ i uključi "Install InkHUD
+display", ili preuzmi gotov firmware s nastavkom `-inkhud` u nazivu. To je zaseban
+firmware, ne postavka u standardnom. Nakon flashanja postavi regiju i vremensku zonu.
+
+Prema službenoj stranici (stanje iz lipnja 2025.) InkHUD podržava, među ostalima,
+**LilyGo T-Echo**, Elecrow ThinkNode M1, LilyGo T3 S3 E-Paper, Heltec MeshPocket, Heltec
+Vision Master E213/E290 i Heltec Wireless Paper. Popis se širi, pa ga provjeri na
+[stranici InkHUD-a](https://meshtastic.org/docs/configuration/device-uis/inkhud/).
+
 ## Zajedničke karakteristike { #zajednicke-karakteristike }
 
 Sve četiri varijante koriste isti temeljni protokol i istu logiku konfiguracije (LoRa regija,

@@ -30,6 +30,8 @@ description: Povijest i organizacija CroMesh zajednice — hrvatska Meshtastic m
   preko **200 node-ova** diljem Hrvatske.
 - **Listopad 2026.** — **150+ članova** u Telegram grupi, **400 MQTT node-ova**,
   postavljeni routeri na Sljemenu, Goranova Radionica ([radiona.org](https://radiona.org)); u planu novi susreti!
+- **12. 12. 2026.** — planirani meetup u Zagrebu, u prostoru Radione; vidi
+  [Novosti](../novosti/index.md).
 
 ## Infrastruktura i tko je održava
 

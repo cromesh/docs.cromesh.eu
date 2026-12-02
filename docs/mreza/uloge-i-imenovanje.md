@@ -53,6 +53,30 @@ uređaja**. Hardver je isti, razlikuje se konfiguracija i način obrade poruka.
     `CLIENT_BASE`, a ostali tvoji node-ovi (`CLIENT` ili `CLIENT_MUTE`) označavaju se kao
     favoriti na njemu. Članak ne navodi verziju firmwarea od koje ova uloga postoji.
 
+### Zero-Cost Hops (firmware 2.7.11+) { #zero-cost-hops }
+
+Poruka koja prolazi preko **favoriziranih routera** ne troši hopove: broj preostalih hopova
+se zadržava, a maksimum od 7 ostaje isti. Prema službenom
+[članku](https://meshtastic.org/blog/zero-cost-hops-favorite-routers/) nema zasebne
+postavke; sve radi kad su uloge i favoriti ispravno postavljeni:
+
+1. Infrastrukturnim node-ovima na uzvisinama postavi `ROUTER`, a za popunjavanje rupa u
+   pokrivenosti `ROUTER_LATE`.
+2. Infrastrukturne routere **međusobno označi kao favorite**.
+3. Na krovnom ili kućnom `CLIENT_BASE` node-u favoriziraj lokalne routere i svoje ručne
+   uređaje.
+
+Hop se štedi samo ako vrijedi sve troje: node ima ulogu `ROUTER`, `ROUTER_LATE` ili
+`CLIENT_BASE`; nije prvi hop paketa; a prethodni relej je favorit i ima ulogu `ROUTER` ili
+`ROUTER_LATE`. Firmware 2.7.11+ trebaju samo ti node-ovi, obični klijenti ne trebaju
+ništa mijenjati.
+
+Ograničenja: favoriziranje routera ne tjera `CLIENT_BASE` da retransmitira sve pakete,
+vremenska pravila i deduplikacija i dalje vrijede, a traceroute je i dalje ograničen na 7
+hopova. Zbog 8-bitnog polja `relay_node` moguće su rijetke kolizije. Najviše koristi
+ima kad su routeri na visokim lokacijama. Zadani hop limit 3 iz
+[Standarda](standardi.md) zato ostaje preporuka.
+
 ### Slučaj: unutarnji node preuzima promet umjesto krovnog
 
 Dva noda na istoj adresi: slabiji unutar zgrade i krovni solarni node s antenom većeg

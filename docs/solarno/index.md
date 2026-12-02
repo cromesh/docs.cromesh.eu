@@ -55,6 +55,27 @@ paraleli).
   jednom 18650 uz Bluetooth uređaj izdrži oko dan i noć.
 - Veća snaga odašiljanja (npr. 27 dBm umjesto 22 dBm) znatno povećava potrošnju.
 
+### Kako izmjeriti potrošnju vlastitog noda { #mjerenje-potrosnje }
+
+Prije kupnje panela i baterije izmjeri koliko tvoj node stvarno troši. Postupak iz
+[službene dokumentacije](https://meshtastic.org/docs/hardware/solar-powered/measure-power-consumption/):
+
+- **Mjerač koji zbraja Wh ili Ah** tijekom vremena (obični multimetri često pokazuju samo
+  trenutne vrijednosti, a male struje zaokružuju na nulu).
+- **Tri node-a:** pošiljatelj spojen USB-om (skripta šalje poruku svakih 120 s s hop
+  limitom 1), node koji testiraš kao router i primatelj u dometu routera, ali izvan
+  izravnog dometa pošiljatelja.
+- Testirani node postavi s ulogom, regijom, presetom i postavkama napajanja koje će imati na
+  terenu.
+- **Ne testiraj na živoj mreži:** koristi neiskorišteni frekvencijski slot i testni naziv
+  (npr. `TEST`).
+- Mjeri **barem sat vremena**, a bolji prosjek daju 2–6 sati.
+
+Račun: snaga = napon × struja (5 V × 50 mA = 250 mW), energija = snaga × vrijeme (250 mW
+tijekom 24 h = 6 Wh). Primjer iz dokumentacije: prosjek od oko 241 mW znači oko 5,8 Wh
+dnevno. Panel mora dnevno davati barem toliko, uz **rezervu** za oblačne dane i gubitke.
+Dokumentacija ne navodi iznos rezerve, pa ga procijeni prema zimi na lokaciji.
+
 ## Solarni regulatori
 
 Preporučena arhitektura autonomnog node-a: **solarni panel → MPPT regulator → baterija

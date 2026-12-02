@@ -56,6 +56,11 @@ Za dublji pregled prednosti i mana pojedinog čipa vidi [ESP32](esp32.md),
 | **Elecrow ThinkNode M1** | nRF52840 | GPS + e-paper; mala potrošnja, izdržljiv, prihvatljiva cijena — preporučen kao mobilni node. Pri neuspjelom ažuriranju koristiti web flasher |
 | **LILYGO T-Deck Plus** | ESP32-S3 | Samostalan uređaj s tipkovnicom i ekranom (ne treba mobitel); dostupan i iz EU (DE) skladišta |
 
+> **Novo:** firmware je dobio podršku za **Heltec Tracker V2** (u alphi 2.7.12). Iskustava
+> zajednice još nema. Za e-ink uređaje (npr. T-Echo, ThinkNode M1) postoji zasebno sučelje
+> **InkHUD**, vidi [Aplikacije](../aplikacije/index.md#zasloni). Firmware 2.8 uklanja
+> nRF52832 target; uređaji s nRF52840 (većina iz tablice) to se ne tiče.
+
 > **Upozorenje — Heltec V4:** Revizija ploče **4.2** ima ozbiljan hardware-ski problem sa
 > šumom (noise floor ~ −83 dB) — pojačava signal, ali i šum, pa je s većim vanjskim
 > antenama (40 cm+) praktički gluh; s malim antenama do 20 cm radi korektno. Revizija

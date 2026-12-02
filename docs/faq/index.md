@@ -107,6 +107,29 @@ checklista: [MQTT i karta](../mqtt/index.md). Nakon ispravne konfiguracije prič
 To je tzv. *Null Island*. Node je izgubio ili obrisao GPS koordinate pa se prijavljuje s
 0,0. Postavi fiksnu lokaciju ili provjeri GPS.
 
+### Novi node ne vidi lokalnu mrežu { #novi-node-ne-vidi-mrezu }
+
+Najčešće su krive postavke, ne uređaj. Node-ovi se čuju samo ako imaju isti **preset** i
+istu frekvenciju. Provjeri redom:
+
+1. **Regija i preset:** u CroMeshu je to `EU_868` i `LongFast` (vidi
+   [Standardi](../mreza/standardi.md)).
+2. **Naziv primarnog kanala:** preimenovanjem primarnog kanala mijenja se frekvencijski
+   slot, pa se više ne čujete s ostalima. Privatne grupe drži na **sekundarnim kanalima**
+   (1–7).
+3. **Ključ kanala:** s ključem koji nemaš ne možeš dekodirati promet.
+4. **Discovery:** aplikacije za Android i Apple imaju funkciju koja redom skenira
+   presete i rangira ih prema broju čuvenih node-ova. Skenira samo zadani slot i javni
+   kanal, pa prazan rezultat ne dokazuje da nikoga nema u blizini.
+5. **Stari zapisi:** node-ovi ostaju u bazi i nakon promjene postavki. Firmware 2.8.1+
+   može označiti node-ove koje nisi čuo na trenutnim postavkama.
+6. **Test dosega:** pošalji **izravnu poruku**. Samo potvrda primatelja dokazuje isporuku,
+   jer poruka na kanalu može izgledati uspješno već kad je jedan susjed ponovi.
+
+Izvor: [Meshtastic blog](https://meshtastic.org/blog/finding-your-local-mesh/). Ako i
+dalje nitko ne odgovara, vjerojatno nisi u dometu (vidi
+[Prvi koraci](../postavke/prvi-koraci.md#4-provjera-rada)).
+
 ### Dodao sam kanal i nestao mi je LongFast!
 
 Kliknuo si **"Replace"** umjesto **"Add"** pri dodavanju kanala. Obriši kanal koji je

@@ -43,6 +43,27 @@ smanjuje. Zaključci zajednice:
 - **Službeni preset CroMesh mreže ostaje `LongFast`.** Svaka buduća promjena bit će
   najavljena i dogovorena u Telegram grupi.
 
+### Kada preset ponovno razmotriti { #kada-ponovno-razmotriti }
+
+Službene [Meshtastic smjernice](https://meshtastic.org/blog/why-your-mesh-should-switch-from-longfast/)
+navode da prelazak s `LongFast` ima smisla kod više od ~60 node-ova, velikog prometa,
+guste urbane pokrivenosti ili zagušenja, uz uvjet da **svi node-ovi u mreži koriste isti
+preset**. Za guste mreže preporučuju `MediumFast`/`MediumSlow` (otprilike 3–4× brži od
+`LongFast`, uz kraći domet). Zajednica je za sebe zadržala strože uvjete iz gornje odluke
+(100+ node-ova u urbanom području i trajno visoko zauzeće kanala).
+
+Ako uvjeti jednom budu zadovoljeni, postupak prema iskustvima Wellingtona i Bay Areae
+(prilagodi ga hrvatskim prilikama):
+
+1. **Test na ključnim lokacijama** (npr. Sljeme) kratko vrijeme, zatim **test dan** za cijelu
+   mrežu od 24 sata, unaprijed najavljen u Telegram grupi.
+2. Promjene na visokim lokacijama radi **Remote Adminom**, redom, uz mogućnost povratka.
+3. Unaprijed odredi **datum prelaska** i koristi **zadanu frekvenciju** novog preseta, da
+   korisnik mora promijeniti samo jednu postavku.
+4. Najavi promjenu svuda (Telegram, javni kanal) s uputom i poveznicom.
+5. Neke routere ostavi privremeno na starom presetu (Wellington ~3 mjeseca) za one koji
+   kasne.
+
 ## Kako smanjiti opterećenje kanala (dogovorene preporuke)
 
 Za zdravlje mreže zajednica preporučuje sljedeće postavke, posebno korisnicima s više

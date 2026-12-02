@@ -42,11 +42,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.body.classList.remove(
     "cromesh-section-blue",
-    "cromesh-section-green"
+    "cromesh-section-green",
+    "cromesh-section-novosti"
   );
 
   // Home keeps the existing landing-page background unchanged.
   if (path === "/") return;
+
+  // Novosti (blog) uses the glowing orange map background.
+  if (path === "/novosti" || path.startsWith("/novosti/")) {
+    document.body.classList.add("cromesh-section-novosti");
+    return;
+  }
 
   // Main topic branches use the green section background.
   const greenPaths = [

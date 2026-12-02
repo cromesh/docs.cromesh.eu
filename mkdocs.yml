@@ -40,6 +40,7 @@ nav:
     - Firmware: firmware/index.md
     - MQTT: mqtt/index.md
     - Mapiranje i nadzor: mapiranje/index.md
+    - Sigurnost i enkripcija: sigurnost/index.md
   - Mreža:
     - Standardi: mreza/standardi.md
     - Kanali: mreza/kanali.md
@@ -50,6 +51,7 @@ nav:
     - Postavke: meshcore/postavke.md
     - Meshtastic i MeshCore: meshcore/meshtastic-i-meshcore.md
     - Poveznice i pravna napomena: meshcore/poveznice.md
+  - Novosti: novosti/index.md
 theme:
   name: material
   language: hr
@@ -130,6 +132,15 @@ plugins:
   - search:
       lang: en
   - tags
+  - blog:
+      blog_dir: novosti
+      post_date_format: long
+      post_url_date_format: yyyy/MM
+      archive_name: Arhiva
+      categories_name: Kategorije
+      post_excerpt: required
+      archive_toc: true
+      categories_toc: true
 copyright: >
   Copyright &copy; 2026 CroMesh (cromesh.eu) — sadržaj dostupan pod licencom
   <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.

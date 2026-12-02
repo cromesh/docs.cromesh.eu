@@ -22,6 +22,7 @@ Sve što trebate za izgradnju, korištenje i razumijevanje CroMesh mreže — na
 <div class="cromesh-actions" markdown>
 [ :octicons-rocket-24: Kreni od početka](uvod/index.md){ .cromesh-button .cromesh-button-primary }
 [ :octicons-book-24: Pregledaj vodiče](postavke/prvi-koraci.md){ .cromesh-button }
+[ :material-newspaper-variant-outline: Novosti](novosti/index.md){ .cromesh-button }
 </div>
 </div>
 

@@ -56,10 +56,27 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 │  ├─ v4.0.1  Stranice obogaćene slikama sa meetupa
 │  ├─ v4.0.2  Nove fotografije
 │  └─ v4.0.3  Prelazak na GitHub Pages
-└─ v4.1.0  Trenutna verzija — plakat meetupa na naslovnici
+└─ v4.1.0  Plakat meetupa na naslovnici
+   └─ v4.1.1  Trenutna verzija — Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
 ```
 
 ## Changelog
+
+### v4.1.1 — Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
+- **Novosti:** novi tab s blogom (Material blog plugin), pozadina sa svjetlećom narančastom
+  3D kartom Hrvatske, arhiva i kategorije. Prve objave: meetup 12. 12. 2026. u Zagrebu, prvi
+  meetup u Karlovcu, Firmware 2.8, Zero-Cost Hops i „Novi node ne vidi lokalnu mrežu”.
+- **Sigurnost i enkripcija:** nova stranica u Softwareu (kanali i zadani ključ, izravne
+  poruke/PKC, Key Verification, potpisani paketi u 2.8, ograničenja, MQTT, pravila za CroMesh).
+- **Firmware:** tablica preporučene verzije i odjeljak „Firmware 2.8 — što čeka” (promjene
+  brojeva node-ova, lokacija, nadogradnja, Ham Mode).
+- **Uloge i imenovanje:** odjeljak o Zero-Cost Hops (2.7.11+).
+- **Česta pitanja i Prvi koraci:** „Novi node ne vidi lokalnu mrežu” (preset, slot, Discovery).
+- **Aplikacije:** zasloni na uređaju (BaseUI, MUI, InkHUD).
+- **Standardi:** kriteriji i postupak za ponovno razmatranje preseta.
+- **Solarni uređaji:** kako izmjeriti potrošnju vlastitog noda.
+- **Odabir uređaja:** Heltec Tracker V2, InkHUD i nRF52832 u 2.8.
+- **Naslovnica i O zajednici:** gumb „Novosti” i unos o meetupu 12. 12. 2026.
 
 ### v4.1.0 — Plakat meetupa na naslovnici
 - **Objava:** `pages.yml` razdvojen na dva posla (build i deploy), prema službenom predlošku GitHub Pages, kako deploy ne bi tražio artefakt prije nego postane vidljiv.

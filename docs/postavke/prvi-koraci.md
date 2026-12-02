@@ -62,7 +62,8 @@ Redoslijedom:
 > mreže — to je trenutno glavni izazov CroMesha, ne greška u tvojim postavkama. Provjeri
 > na [karti](https://map.cromesh.eu) gdje su najbliži node-ovi. Domet presudno ovisi o
 > visini antene i liniji optičke vidljivosti; sa stock antenom u urbanoj sredini
-> realno je 1–2 km.
+> realno je 1–2 km. Ako sumnjaš na postavke, vidi
+> [Novi node ne vidi lokalnu mrežu](../faq/index.md#novi-node-ne-vidi-mrezu).
 
 ## 5. Savjeti za bateriju (mobilni uređaji)
 
