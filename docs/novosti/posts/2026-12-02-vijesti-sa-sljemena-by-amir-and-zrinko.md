@@ -1,7 +1,5 @@
 ---
 date: 2026-12-02
-authors:
-  - why0712
 categories:
   - Routing
 slug: vijesti-sa-sljemena-by-amir-and-zrinko
@@ -9,7 +7,7 @@ slug: vijesti-sa-sljemena-by-amir-and-zrinko
 
 # Vijesti sa Sljemena: CroMesh nodovi na zimskom testu
 
-Snijeg i led prekrili su Sljeme, ali naši vanjski CroMesh uređaji i dalje su na svojim mjestima. Fotografije prikazuju dvije instalacije izložene zimskim uvjetima – dobar podsjetnik koliko su[...]
+Snijeg i led prekrili su Sljeme, ali naši vanjski CroMesh uređaji i dalje su na svojim mjestima. Fotografije prikazuju dvije instalacije izložene zimskim uvjetima – dobar podsjetnik koliko su uređaji izloženi vanjskim utjecajima.
 
 <!-- more -->
 
@@ -30,7 +28,7 @@ Ovakva izvedba kombinira štedljivu platformu, baterijsko napajanje i solarni pa
 
 ### Zima kao terenski test
 
-Snijeg, led i niske temperature predstavljaju izazov za svaku vanjsku instalaciju. Ove fotografije bilježe stvarne uvjete na terenu i pokazuju kako su uređaji i njihova montaža izloženi zimski[...]
+Snijeg, led i niske temperature predstavljaju izazov za svaku vanjsku instalaciju. Ove fotografije bilježe stvarne uvjete na terenu i pokazuju kako su uređaji i njihova montaža izloženi zimskim uvjetima.
 
 **Veliko hvala Zrinku iz CroMesh.eu, autoru fotografija, na bilježenju ovih zimskih uvjeta i doprinosu CroMesh zajednici!**
 
