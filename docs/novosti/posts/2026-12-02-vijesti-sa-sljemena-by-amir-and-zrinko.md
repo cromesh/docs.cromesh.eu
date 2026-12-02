@@ -34,7 +34,7 @@ Snijeg, led i niske temperature predstavljaju izazov za svaku vanjsku instalacij
 
 ---
 
-*Zrinko, CroMesh.eu*
+*Amir, CroMesh.eu*
 
 <figure class="cromesh-doc-photo">
   <img src="/assets/images/MT_router.jpg" alt="MT router na stupu, prekriven snijegom" loading="lazy">
