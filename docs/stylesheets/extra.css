@@ -377,10 +377,10 @@ body.cromesh-section-green .md-content__inner {
 }
 
 
-/* v4.1.1 — Novosti (10. tab, desno od MeshCorea): ikona novina */
+/* v4.1.2 — Novosti (10. tab, desno od MeshCorea): tri uskličnika, srednji najveći */
 .md-tabs__list > .md-tabs__item:nth-child(10) > .md-tabs__link::before {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M7%209h10M7%2013h10M7%2016.5h6%22/%3E%3C/g%3E%3C/svg%3E");
-  mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M7%209h10M7%2013h10M7%2016.5h6%22/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Cg%20fill=%22%23000%22%20stroke=%22%23000%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M5%209.5V14%22%20stroke-width=%222.6%22%20fill=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2218%22%20r=%221.5%22%20stroke=%22none%22/%3E%3Cpath%20d=%22M12%203V15%22%20stroke-width=%223.8%22%20fill=%22none%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2220%22%20r=%222.2%22%20stroke=%22none%22/%3E%3Cpath%20d=%22M19%209.5V14%22%20stroke-width=%222.6%22%20fill=%22none%22/%3E%3Ccircle%20cx=%2219%22%20cy=%2218%22%20r=%221.5%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Cg%20fill=%22%23000%22%20stroke=%22%23000%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M5%209.5V14%22%20stroke-width=%222.6%22%20fill=%22none%22/%3E%3Ccircle%20cx=%225%22%20cy=%2218%22%20r=%221.5%22%20stroke=%22none%22/%3E%3Cpath%20d=%22M12%203V15%22%20stroke-width=%223.8%22%20fill=%22none%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2220%22%20r=%222.2%22%20stroke=%22none%22/%3E%3Cpath%20d=%22M19%209.5V14%22%20stroke-width=%222.6%22%20fill=%22none%22/%3E%3Ccircle%20cx=%2219%22%20cy=%2218%22%20r=%221.5%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* v4.1.1 — Novosti: pozadina svjetleće narančaste 3D karte Hrvatske */

@@ -57,10 +57,16 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 │  ├─ v4.0.2  Nove fotografije
 │  └─ v4.0.3  Prelazak na GitHub Pages
 └─ v4.1.0  Plakat meetupa na naslovnici
-   └─ v4.1.1  Trenutna verzija — Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
+   ├─ v4.1.1  Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
+   └─ v4.1.2  Trenutna verzija — ikona Novosti i objava o III. meetupu
 ```
 
 ## Changelog
+
+### v4.1.2 — Ikona Novosti i objava o III. meetupu
+- **Novosti:** nova ikona taba (tri uskličnika, srednji najveći).
+- **Objava:** „III. CroMesh meetup u Zagrebu: povežimo se u mreži!” (2. 12. 2026.) s novim
+  plakatom, rasporedom i uputama za prezentacije.
 
 ### v4.1.1 — Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
 - **Novosti:** novi tab s blogom (Material blog plugin), pozadina sa svjetlećom narančastom
