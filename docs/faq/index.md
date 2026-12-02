@@ -115,11 +115,11 @@ istu frekvenciju. Provjeri redom:
 1. **Regija i preset:** u CroMeshu je to `EU_868` i `LongFast` (vidi
    [Standardi](../mreza/standardi.md)).
 2. **Naziv primarnog kanala:** preimenovanjem primarnog kanala mijenja se frekvencijski
-   slot, pa se više ne čujete s ostalima. Privatne grupe drži na **sekundarnim kanalima**
+   pojas, pa se više ne čujete s ostalima. Privatne grupe drži na **sekundarnim kanalima**
    (1–7).
 3. **Ključ kanala:** s ključem koji nemaš ne možeš dekodirati promet.
 4. **Discovery:** aplikacije za Android i Apple imaju funkciju koja redom skenira
-   presete i rangira ih prema broju čuvenih node-ova. Skenira samo zadani slot i javni
+   presete i rangira ih prema broju node-ova koje je aplikacija čula. Skenira samo zadani slot i javni
    kanal, pa prazan rezultat ne dokazuje da nikoga nema u blizini.
 5. **Stari zapisi:** node-ovi ostaju u bazi i nakon promjene postavki. Firmware 2.8.1+
    može označiti node-ove koje nisi čuo na trenutnim postavkama.

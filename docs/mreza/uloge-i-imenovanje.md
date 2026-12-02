@@ -60,7 +60,7 @@ se zadržava, a maksimum od 7 ostaje isti. Prema službenom
 [članku](https://meshtastic.org/blog/zero-cost-hops-favorite-routers/) nema zasebne
 postavke; sve radi kad su uloge i favoriti ispravno postavljeni:
 
-1. Infrastrukturnim node-ovima na uzvisinama postavi `ROUTER`, a za popunjavanje rupa u
+1. Infrastrukturnim node-ovima na uzvisinama postavi `ROUTER`, a za popunjavanje praznina u
    pokrivenosti `ROUTER_LATE`.
 2. Infrastrukturne routere **međusobno označi kao favorite**.
 3. Na krovnom ili kućnom `CLIENT_BASE` node-u favoriziraj lokalne routere i svoje ručne

@@ -15,7 +15,7 @@ infrastrukture troši manje hopova, a maksimum od 7 ostaje isti.
 
 Funkcija nema zasebnu postavku, uključuje se postavljanjem uloga i favorita:
 
-- `ROUTER` za istaknute lokacije, `ROUTER_LATE` za popunjavanje rupa, `CLIENT_BASE` kod kuće.
+- `ROUTER` za istaknute lokacije, `ROUTER_LATE` za popunjavanje praznina, `CLIENT_BASE` kod kuće.
 - Infrastrukturni routeri međusobno su označeni kao favoriti.
 - Na krovnom `CLIENT_BASE` node-u favoriziraj lokalne routere i svoje ručne uređaje.
 

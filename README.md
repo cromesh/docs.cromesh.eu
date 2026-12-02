@@ -58,10 +58,17 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 │  └─ v4.0.3  Prelazak na GitHub Pages
 └─ v4.1.0  Plakat meetupa na naslovnici
    ├─ v4.1.1  Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
-   └─ v4.1.2  Trenutna verzija — ikona Novosti i objava o III. meetupu
+   ├─ v4.1.2  Ikona Novosti i objava o III. meetupu
+   └─ v4.1.3  Trenutna verzija — lektura novih tekstova
 ```
 
 ## Changelog
+
+### v4.1.3 — Lektura novih tekstova
+- **Lektura:** „Uklonjen je nRF52832 target”, „rangira ih po broju node-ova koje je aplikacija
+  čula”, „frekvencijski pojas” (umjesto „slot”) i „popunjavanje praznina” (umjesto „rupa”) u
+  objavama Novosti, Čestim pitanjima i Ulogama i imenovanju.
+- **Novosti:** objava o III. meetupu ima datum 2. 12. 2026. i najnovija je među novim objavama.
 
 ### v4.1.2 — Ikona Novosti i objava o III. meetupu
 - **Novosti:** nova ikona taba (tri uskličnika, srednji najveći).

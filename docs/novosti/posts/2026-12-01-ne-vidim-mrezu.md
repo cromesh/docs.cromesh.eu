@@ -14,13 +14,13 @@ koja ti to pomaže provjeriti.
 <!-- more -->
 
 Discovery redom prolazi kroz presete, sluša na svakom određeno vrijeme i rangira ih po
-broju čuvenih node-ova. Skenira samo zadani slot i javni kanal, pa prazan rezultat ne
+broju node-ova koje je aplikacija čula. Skenira samo zadani slot i javni kanal, pa prazan rezultat ne
 znači da nikoga nema u blizini.
 
 Korisni koraci, kratko:
 
 1. Provjeri regiju (`EU_868`) i preset (`LongFast`, kako je dogovoreno u CroMeshu).
-2. Ne preimenuj primarni kanal: preimenovanjem se mijenja frekvencijski slot.
+2. Ne preimenuj primarni kanal: preimenovanjem se mijenja frekvencijski pojas.
 3. Privatne grupe drži na sekundarnim kanalima, ne na primarnom.
 4. Isprobaj izravnu poruku. Samo potvrda primatelja dokazuje isporuku.
 
