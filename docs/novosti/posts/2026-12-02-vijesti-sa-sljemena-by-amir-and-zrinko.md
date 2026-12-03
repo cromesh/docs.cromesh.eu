@@ -30,18 +30,17 @@ Ovakva izvedba kombinira štedljivu platformu, baterijsko napajanje i solarni pa
 
 Snijeg, led i niske temperature predstavljaju izazov za svaku vanjsku instalaciju. Ove fotografije bilježe stvarne uvjete na terenu i pokazuju kako su uređaji i njihova montaža izloženi zimskim uvjetima.
 
-**Veliko hvala Zrinku iz CroMesh.eu, autoru fotografija, na bilježenju ovih zimskih uvjeta i doprinosu CroMesh zajednici!**
 
 ---
 
-*Amir, CroMesh.eu*
+*Zrinko & Amir, CroMesh.eu*
 
 <figure class="cromesh-doc-photo">
   <img src="/assets/images/MT_router.jpg" alt="MT router na stupu, prekriven snijegom" loading="lazy">
-  <figcaption>MT router na stupu – zimski uvjeti na Sljemenu. Foto: Zrinko, CroMesh.eu</figcaption>
+  <figcaption>MT router na stupu – zimski uvjeti na Sljemenu. CroMesh.eu</figcaption>
 </figure>
 
 <figure class="cromesh-doc-photo">
   <img src="/assets/images/MC_router.jpg" alt="MC repetitor montiran na ogradi, prekriven snijegom i ledom" loading="lazy">
-  <figcaption>MC repetitor na ogradi, približno 3 m od MT routera. Foto: Zrinko, CroMesh.eu</figcaption>
+  <figcaption>MC repetitor na ogradi, približno 3 m od MT routera. CroMesh.eu</figcaption>
 </figure>
