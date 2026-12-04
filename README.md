@@ -10,9 +10,10 @@ Ova dokumentacija koristi [MkDocs Material](https://squidfunk.github.io/mkdocs-m
 - **Postavke** — prvi koraci i konfiguracija uređaja (LoRa, kanali, korisnik, uređaj, MQTT)
 - **Odabir uređaja** — usporedba čipova (ESP32, nRF52, RP2040) i preporuke uređaja
 - **Hardware** — antene, montaža i zaštita, 3D print kućišta, solarno napajanje, oživljavanje i punjenje LiIon ćelija
-- **Software** — aplikacije, firmware, MQTT, mapiranje i nadzor
+- **Software** — aplikacije, firmware, MQTT, mapiranje i nadzor, sigurnost i enkripcija
 - **Mreža** — dogovoreni standardi, kanali, uloge node-ova, infrastruktura (poznati routeri i repetitori)
 - **MeshCore** — pregled protokola, postavke (uključujući usmjeravanje, povezivanje i observere te poznate probleme), rad uz Meshtastic, poveznice i pravna napomena
+- **Novosti** — blog zajednice: meetupi, firmware, routing (arhiva i kategorije)
 
 ## Licenca
 
@@ -48,21 +49,41 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
 │  ├─ v3.8.1  Ispravak: CLIENT_BASE nije zastario
 │  ├─ v3.8.2  18650 vodič: napomena o niskom naponu i čišćenje teksta
 │  └─ v3.8.3  Listopad 2026 u povijesti zajednice, ispravak README-a
-├─ v3.9.0  MeshCore tab, nove stranice i nadopune iz zajednice
-│  ├─ v3.9.1  Riješeni TODO-i, ikona MeshCore taba, ispravljene tvrdnje
-│  ├─ v3.9.2  Fotografije, provjera prema službenoj dokumentaciji i preuređenje MeshCore taba
-│  └─ v3.9.3  Svaka stranica u vlastitoj mapi, lektura i čišćenje MeshCore taba
-├─ v4.0.0  MeshCore tab dovršen, lektura i ispravci
-│  ├─ v4.0.1  Stranice obogaćene slikama sa meetupa
-│  ├─ v4.0.2  Nove fotografije
-│  └─ v4.0.3  Prelazak na GitHub Pages
-└─ v4.1.0  Plakat meetupa na naslovnici
-   ├─ v4.1.1  Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
-   ├─ v4.1.2  Ikona Novosti i objava o III. meetupu
-   └─ v4.1.3  Trenutna verzija — lektura novih tekstova
+└─ v3.9.0  MeshCore tab, nove stranice i nadopune iz zajednice
+   ├─ v3.9.1  Riješeni TODO-i, ikona MeshCore taba, ispravljene tvrdnje
+   ├─ v3.9.2  Fotografije, provjera prema službenoj dokumentaciji i preuređenje MeshCore taba
+   └─ v3.9.3  Svaka stranica u vlastitoj mapi, lektura i čišćenje MeshCore taba
+```
+
+Grana v4.x (od v4.0.0):
+
+```text
+v4.0.0   2026-10-22  MeshCore tab dovršen, lektura i ispravci
+├─ v4.0.1  Stranice obogaćene slikama sa meetupa
+├─ v4.0.2  Nove fotografije
+├─ v4.0.3  Prelazak na GitHub Pages
+├─ v4.1.0  Plakat meetupa na naslovnici
+│  ├─ v4.1.1  Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
+│  ├─ v4.1.2  Ikona Novosti i objava o III. meetupu
+│  └─ v4.1.3  Lektura novih tekstova
+└─ v4.2.0  Trenutna verzija — Vijesti sa Sljemena (zimski test nodova)
 ```
 
 ## Changelog
+
+### v4.2.0 — Vijesti sa Sljemena (zimski test nodova)
+- **Novosti:** nova objava „Vijesti sa Sljemena: CroMesh nodovi na zimskom testu” (2. 12. 2026.,
+  kategorija Routing, potpis „Zrinko & Amir, CroMesh.eu”): MT router na stupu i MC repetitor na
+  ogradi, približno 3 m od routera, izloženi snijegu i ledu.
+- **Novosti:** opis solarne izvedbe repetitora: Seeed Studio XIAO nRF52840, dvije Li-Ion ćelije
+  18650 (oko 4400 mAh), solarni panel deklariran do 10 W (izmjereno oko 2,5 W), mali solarni
+  regulator, BMS modul i sleeve dipol antena od 2 dBi.
+- **Fotografije:** nove fotografije `MT_router.jpg` i `MC_router.jpg` s opisima bez imena autora
+  (CroMesh.eu).
+- **Novosti:** objava o III. meetupu ima novi odjeljak „Lokacija” iznad „Što je CroMesh meetup?”
+  s poveznicom na kartu (Nova cesta 186, Zagreb) i poveznicom na [Radionu](https://radiona.org/).
+- **Ispravci:** objava ne koristi polje autora koje blog plugin ne prepoznaje (build je zbog toga
+  pao), a putanje slika zamijenjene su apsolutnima (`/assets/images/...`).
 
 ### v4.1.3 — Lektura novih tekstova
 - **Lektura:** „Uklonjen je nRF52832 target”, „rangira ih po broju node-ova koje je aplikacija

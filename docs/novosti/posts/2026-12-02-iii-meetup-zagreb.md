@@ -12,6 +12,11 @@ okuplja entuzijaste za bežičnu komunikaciju, razmjenu znanja i praktične demo
 
 <!-- more -->
 
+## Lokacija
+
+📍 [Nova cesta 186, Zagreb](https://www.google.com/maps/search/?api=1&query=Nova+cesta+186+Zagreb) (otvori
+u kartama), prostor [Radione](https://radiona.org/).
+
 ## Što je CroMesh meetup?
 
 Okupljanje entuzijasta za bežičnu komunikaciju: razmjena znanja, praktične demonstracije i
@@ -27,7 +32,7 @@ usmjerili zajednicu prema visokoj kvaliteti na **EU 868 MHz**.
 | 13–15h | Duže i kraće prezentacije |
 | od 15h nadalje | Druženje |
 
-Lokacija je prostor Radione. Hvala, Gorane!
+Lokacija je prostor [Radione](https://radiona.org/). Hvala, Gorane!
 
 ## Prijavi prezentaciju
 
