@@ -53,11 +53,6 @@ v3.0.0   2026-07-22  Restrukturirana navigacija
    ├─ v3.9.1  Riješeni TODO-i, ikona MeshCore taba, ispravljene tvrdnje
    ├─ v3.9.2  Fotografije, provjera prema službenoj dokumentaciji i preuređenje MeshCore taba
    └─ v3.9.3  Svaka stranica u vlastitoj mapi, lektura i čišćenje MeshCore taba
-```
-
-Grana v4.x (od v4.0.0):
-
-```text
 v4.0.0   2026-10-22  MeshCore tab dovršen, lektura i ispravci
 ├─ v4.0.1  Stranice obogaćene slikama sa meetupa
 ├─ v4.0.2  Nove fotografije
@@ -66,12 +61,12 @@ v4.0.0   2026-10-22  MeshCore tab dovršen, lektura i ispravci
 │  ├─ v4.1.1  Novosti, Sigurnost i novosti iz firmwarea 2.7/2.8
 │  ├─ v4.1.2  Ikona Novosti i objava o III. meetupu
 │  └─ v4.1.3  Lektura novih tekstova
-└─ v4.2.0  Trenutna verzija — Vijesti sa Sljemena (zimski test nodova)
+└─ v4.2.0  Trenutna verzija — Vijesti sa Sljemena, Radiona, malla.cromesh.eu
 ```
 
 ## Changelog
 
-### v4.2.0 — Vijesti sa Sljemena (zimski test nodova)
+### v4.2.0 — Vijesti sa Sljemena, Radiona i malla.cromesh.eu
 - **Novosti:** nova objava „Vijesti sa Sljemena: CroMesh nodovi na zimskom testu” (2. 12. 2026.,
   kategorija Routing, potpis „Zrinko & Amir, CroMesh.eu”): MT router na stupu i MC repetitor na
   ogradi, približno 3 m od routera, izloženi snijegu i ledu.
@@ -80,6 +75,9 @@ v4.0.0   2026-10-22  MeshCore tab dovršen, lektura i ispravci
   regulator, BMS modul i sleeve dipol antena od 2 dBi.
 - **Fotografije:** nove fotografije `MT_router.jpg` i `MC_router.jpg` s opisima bez imena autora
   (CroMesh.eu).
+- **Novosti:** nova objava „NOVO: malla.cromesh.eu” (6. 12. 2026., kategorija Infrastruktura):
+  map.cromesh.eu preselila je na fizički server kolege Sipe, koji je pokrenuo i Mallu
+  (analizator Meshtastic mreže), uz skrinšot nadzorne ploče, opis što stranica radi i SLA od 99 %.
 - **Novosti:** objava o III. meetupu ima novi odjeljak „Lokacija” iznad „Što je CroMesh meetup?”
   s poveznicom na kartu (Nova cesta 186, Zagreb) i poveznicom na [Radionu](https://radiona.org/).
 - **Ispravci:** objava ne koristi polje autora koje blog plugin ne prepoznaje (build je zbog toga
